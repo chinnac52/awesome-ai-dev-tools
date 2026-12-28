@@ -2276,3 +2276,69 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "MOTSELL VPS Catalog MCP"
+url = "https://github.com/motsell/vps-catalog-mcp"
+category = "mcp"
+blurb = "Read-only Go MCP server for filtering MOTSELL KVM VPS plans by CPU, RAM, disk and 1 to 12 month rental pricing."
+pick_when = "You want an MCP client to look up verified VPS specs, USD rental prices, and checkout links from a local Go binary."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Liebreich EU Compliance MCP"
+url = "https://github.com/Liebreich-Software/liebreich-mcp-compliance"
+category = "mcp"
+blurb = "Hosted MCP server with an MIT CLI for EU compliance checks: XRechnung, ZUGFeRD, GDPR, BFSG, NIS2, DORA and VIES/LEI."
+pick_when = "You need agents to validate German e-invoices or EU regulatory obligations via MCP or CLI."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Kaeso"
+url = "https://github.com/logicplanes/kaeso"
+category = "llm-gateways"
+blurb = "Self-hosted MIT Rust AI gateway. Apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key."
+pick_when = "You want a self-hosted gateway with hard or soft budgets, roles, and audit logs."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Appcanto MCP"
+url = "https://github.com/Younkyum/appcanto-mcp"
+category = "mcp"
+blurb = "Remote Streamable HTTP MCP server (21 tools, Bearer auth) querying App Store Connect, Google Play, AdMob, AdSense and GA4."
+pick_when = "You ship iOS or Android apps and want Claude Code or Cursor to query unified store sales, ad revenue and GA4 metrics."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "AI K-Stock Data"
+url = "https://aikstockdata.com/en/api"
+category = "rag-and-data"
+blurb = "Static JSON/CSV feeds and hosted MCP for 2,774 Korean listed stocks: T+1 settled closes, DART filings with timestamps, and earnings."
+pick_when = "You want Korean equity closing prices and DART filings in Python or an agent without an API key or sign-up."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "RebillGraph"
+url = "https://github.com/chinnac52/Rebill-Graph"
+category = "observability"
+blurb = "Local Python profiler that maps context rebilling, repeated tool output and token usage in coding-agent transcripts."
+pick_when = "You want to prove which repeated content your coding agent keeps paying to reread, without uploading the transcript."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true

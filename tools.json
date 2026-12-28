@@ -117,6 +117,19 @@
     "pick_when": "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
   },
   {
+    "name": "AI K-Stock Data",
+    "url": "https://aikstockdata.com/en/api",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Static JSON/CSV feeds and hosted MCP for 2,774 Korean listed stocks: T+1 settled closes, DART filings with timestamps, and earnings.",
+    "pick_when": "You want Korean equity closing prices and DART filings in Python or an agent without an API key or sign-up."
+  },
+  {
     "name": "ai-panel",
     "url": "https://github.com/ai-dashboad/ai-panel",
     "category": "llm-gateways",
@@ -180,6 +193,19 @@
     "health": "unchecked",
     "blurb": "Open-source team chat workspace connecting local Claude Code, Codex, and OpenCode agents via @alook/daemon with zero per-seat fees.",
     "pick_when": "You want humans and local coding agents collaborating in shared channels without moving repos or keys to a cloud sandbox."
+  },
+  {
+    "name": "Appcanto MCP",
+    "url": "https://github.com/Younkyum/appcanto-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Remote Streamable HTTP MCP server (21 tools, Bearer auth) querying App Store Connect, Google Play, AdMob, AdSense and GA4.",
+    "pick_when": "You ship iOS or Android apps and want Claude Code or Cursor to query unified store sales, ad revenue and GA4 metrics."
   },
   {
     "name": "Arize Phoenix",
@@ -1027,6 +1053,19 @@
     "pick_when": "You want a terminal agent that works with any OpenAI-compatible model provider."
   },
   {
+    "name": "Kaeso",
+    "url": "https://github.com/logicplanes/kaeso",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Self-hosted MIT Rust AI gateway. Apps keep an OpenAI, Anthropic, Gemini, or ElevenLabs SDK and change the base URL and key.",
+    "pick_when": "You want a self-hosted gateway with hard or soft budgets, roles, and audit logs."
+  },
+  {
     "name": "Kilo Code",
     "url": "https://github.com/Kilo-Org/kilocode",
     "category": "coding-agents",
@@ -1155,6 +1194,19 @@
     "health": "ok",
     "blurb": "Platform for agents with long-term, self-editing memory.",
     "pick_when": "You want agents that keep and manage memory across sessions."
+  },
+  {
+    "name": "Liebreich EU Compliance MCP",
+    "url": "https://github.com/Liebreich-Software/liebreich-mcp-compliance",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server with an MIT CLI for EU compliance checks: XRechnung, ZUGFeRD, GDPR, BFSG, NIS2, DORA and VIES/LEI.",
+    "pick_when": "You need agents to validate German e-invoices or EU regulatory obligations via MCP or CLI."
   },
   {
     "name": "lighteval",
@@ -1623,6 +1675,19 @@
     "health": "ok",
     "blurb": "Run and fine-tune language models on Apple silicon with MLX.",
     "pick_when": "You tune models on a Mac."
+  },
+  {
+    "name": "MOTSELL VPS Catalog MCP",
+    "url": "https://github.com/motsell/vps-catalog-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Read-only Go MCP server for filtering MOTSELL KVM VPS plans by CPU, RAM, disk and 1 to 12 month rental pricing.",
+    "pick_when": "You want an MCP client to look up verified VPS specs, USD rental prices, and checkout links from a local Go binary."
   },
   {
     "name": "Movoa",
@@ -2117,6 +2182,19 @@
     "health": "unchecked",
     "blurb": "Reads PDFs, scans and Office files with a vision model into Markdown or your schema, with the page position of most values.",
     "pick_when": "You need to check extracted values against the page, or want to self-host behind Reducto client code."
+  },
+  {
+    "name": "RebillGraph",
+    "url": "https://github.com/chinnac52/Rebill-Graph",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local Python profiler that maps context rebilling, repeated tool output and token usage in coding-agent transcripts.",
+    "pick_when": "You want to prove which repeated content your coding agent keeps paying to reread, without uploading the transcript."
   },
   {
     "name": "RedactMint",
